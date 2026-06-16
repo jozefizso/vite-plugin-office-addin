@@ -26,6 +26,10 @@
     "vite": ">=4.5.0"
   },
   "repository": "https://github.com/jozefizso/vite-plugin-office-addin.git",
+  "bugs": {
+    "url": "https://github.com/jozefizso/vite-plugin-office-addin/issues"
+  },
+  "homepage": "https://github.com/jozefizso/vite-plugin-office-addin#readme",
   "keywords": [
     "vite",
     "vite-plugin",
