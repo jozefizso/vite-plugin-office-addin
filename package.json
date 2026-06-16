@@ -35,5 +35,9 @@
     "yarn": true,
     "tests": false,
     "message": "vite-plugin-office-addin v%s"
+  },
+  "homepage": "https://github.com/jozefizso/vite-plugin-office-addin",
+  "bugs": {
+    "url": "https://github.com/jozefizso/vite-plugin-office-addin/issues"
   }
 }
